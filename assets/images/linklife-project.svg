@@ -1,0 +1,42 @@
+<svg width="400" height="250" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bloodBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dc2626;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#991b1b;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="250" fill="#1f2937" rx="10"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="400" height="50" fill="url(#bloodBg)" rx="10"/>
+  <text x="200" y="30" text-anchor="middle" fill="white" font-family="Arial" font-size="18" font-weight="bold">Link Life - Blood Donation</text>
+  
+  <!-- Blood Drop Icon -->
+  <path d="M 80 100 Q 60 80 80 60 Q 100 80 80 100 Q 80 120 80 100" fill="#dc2626"/>
+  
+  <!-- Search Section -->
+  <rect x="120" y="70" width="250" height="30" fill="#374151" rx="5"/>
+  <text x="130" y="90" fill="#9ca3af" font-family="Arial" font-size="12">Search Blood Donors...</text>
+  
+  <!-- Donor Cards -->
+  <rect x="50" y="120" width="100" height="80" fill="#374151" rx="5"/>
+  <circle cx="100" cy="140" r="10" fill="#14b8a6"/>
+  <text x="100" y="165" text-anchor="middle" fill="white" font-size="10">Donor 1</text>
+  <text x="100" y="180" text-anchor="middle" fill="#dc2626" font-size="12" font-weight="bold">O+</text>
+  
+  <rect x="170" y="120" width="100" height="80" fill="#374151" rx="5"/>
+  <circle cx="220" cy="140" r="10" fill="#14b8a6"/>
+  <text x="220" y="165" text-anchor="middle" fill="white" font-size="10">Donor 2</text>
+  <text x="220" y="180" text-anchor="middle" fill="#dc2626" font-size="12" font-weight="bold">A+</text>
+  
+  <rect x="290" y="120" width="100" height="80" fill="#374151" rx="5"/>
+  <circle cx="340" cy="140" r="10" fill="#14b8a6"/>
+  <text x="340" y="165" text-anchor="middle" fill="white" font-size="10">Donor 3</text>
+  <text x="340" y="180" text-anchor="middle" fill="#dc2626" font-size="12" font-weight="bold">B+</text>
+  
+  <!-- Request Button -->
+  <rect x="150" y="220" width="100" height="25" fill="#dc2626" rx="5"/>
+  <text x="200" y="237" text-anchor="middle" fill="white" font-size="12">Request Blood</text>
+</svg>

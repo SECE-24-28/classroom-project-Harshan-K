@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HARSHAN K – Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    .profile-img { 
+      background: linear-gradient(135deg, #0f766e, #14b8a6);
+      padding: 4px;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-900 text-gray-200">
+
+  <!-- HEADER -->
+  <header class="bg-gray-800/60 backdrop-blur-xl py-6 sticky top-0 z-50 shadow-lg border-b border-gray-700">
+    <div class="max-w-6xl mx-auto flex justify-between items-center px-6">
+      <h1 class="text-3xl font-bold text-teal-400 tracking-wide">HARSHAN K</h1>
+
+      <nav class="space-x-6 text-gray-300 hidden md:block">
+        <a href="#about" class="hover:text-teal-400 transition">About</a>
+        <a href="pages/skills.html" class="hover:text-teal-400 transition">Skills</a>
+        <a href="pages/projects.html" class="hover:text-teal-400 transition">Projects</a>
+        <a href="#achievements" class="hover:text-teal-400 transition">Achievements</a>
+        <a href="#certifications" class="hover:text-teal-400 transition">Certifications</a>
+        <a href="#contact" class="hover:text-teal-400 transition">Contact</a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button class="md:hidden text-teal-400" onclick="toggleMenu()">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-gray-800 px-6 py-4">
+      <a href="#about" class="block py-2 hover:text-teal-400 transition">About</a>
+      <a href="pages/skills.html" class="block py-2 hover:text-teal-400 transition">Skills</a>
+      <a href="pages/projects.html" class="block py-2 hover:text-teal-400 transition">Projects</a>
+      <a href="#achievements" class="block py-2 hover:text-teal-400 transition">Achievements</a>
+      <a href="#certifications" class="block py-2 hover:text-teal-400 transition">Certifications</a>
+      <a href="#contact" class="block py-2 hover:text-teal-400 transition">Contact</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="max-w-6xl mx-auto mt-16 px-6">
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <div class="text-center lg:text-left animate-on-scroll">
+        <h2 class="text-5xl font-extrabold text-gray-100 animate-float">
+          Hi, I'm <span class="text-teal-400">HARSHAN</span> 👋
+        </h2>
+        <p class="mt-4 text-gray-400 text-lg">
+          AI & Data Science Student • Full Stack Learner • Problem Solver  
+        </p>
+        <div class="flex flex-wrap gap-4 mt-6 justify-center lg:justify-start">
+          <a href="#projects" class="px-6 py-3 bg-teal-500 hover:bg-teal-600 text-black font-semibold rounded-xl transition shadow-lg hover:shadow-teal-400/40">
+            View My Projects
+          </a>
+          <a href="pages/projects.html" class="px-6 py-3 border border-teal-400 text-teal-400 hover:bg-teal-400 hover:text-black font-semibold rounded-xl transition">
+            Detailed Projects
+          </a>
+        </div>
+      </div>
+      <div class="flex justify-center lg:justify-end animate-on-scroll">
+        <div class="profile-img rounded-full">
+          <img src="assets/images/clg_pic.jpg" alt="Harshan K" class="w-80 h-80 rounded-full object-cover shadow-2xl hover:scale-105 transition-transform duration-300">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-6xl mx-auto p-6 mt-20 animate-on-scroll">
+    <h2 class="text-3xl font-semibold border-b border-gray-700 pb-3">About Me</h2>
+    <div class="grid lg:grid-cols-3 gap-8 mt-8">
+      <div class="lg:col-span-2">
+        <p class="text-gray-300 leading-relaxed">
+          I'm <span class="text-teal-400 font-semibold">Harshan K</span>, pursuing B.Tech in Artificial Intelligence and Data Science 
+          (2024–2028) at Sri Eshwar College of Engineering with a CGPA of 8.3 up to 2nd semester.
+          I'm passionate about AI, software development, building scalable applications, and solving real-world problems.
+        </p>
+        <p class="text-gray-300 leading-relaxed mt-4">
+          I have solved <span class="text-teal-400 font-semibold">950+ Skillrack</span> problems,
+          <span class="text-teal-400 font-semibold">160+ LeetCode</span> problems, and 
+          <span class="text-teal-400 font-semibold">40+ HackerRank</span> problems, strengthening my coding and analytical abilities.
+        </p>
+      </div>
+      <div class="bg-gray-800/50 p-6 rounded-xl">
+        <h3 class="text-xl font-semibold text-teal-400 mb-4">Quick Stats</h3>
+        <div class="space-y-3">
+          <div class="flex justify-between">
+            <span>CGPA</span>
+            <span class="text-teal-400 font-semibold">8.3</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Problems Solved</span>
+            <span class="text-teal-400 font-semibold">1150+</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Projects</span>
+            <span class="text-teal-400 font-semibold">3+</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Certifications</span>
+            <span class="text-teal-400 font-semibold">6+</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="max-w-6xl mx-auto p-6 mt-20 animate-on-scroll">
+    <h2 class="text-3xl font-semibold border-b border-gray-700 pb-3">Skills</h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+      <div class="p-5 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition hover:border-teal-400/50">
+        <h3 class="text-teal-400 font-semibold mb-2">Programming</h3>
+        <p class="text-gray-300">C (Basic), C++ (Basic), Java, Python</p>
+      </div>
+
+      <div class="p-5 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition hover:border-teal-400/50">
+        <h3 class="text-teal-400 font-semibold mb-2">Web Development</h3>
+        <p class="text-gray-300">HTML, CSS, JavaScript</p>
+      </div>
+
+      <div class="p-5 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition hover:border-teal-400/50">
+        <h3 class="text-teal-400 font-semibold mb-2">Backend & Database</h3>
+        <p class="text-gray-300">Spring Boot, REST APIs, MySQL</p>
+      </div>
+
+      <div class="p-5 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition hover:border-teal-400/50">
+        <h3 class="text-teal-400 font-semibold mb-2">AI Tools</h3>
+        <p class="text-gray-300">Claude AI, DeepSeek, Docbot AI, Perplexity, Amazon Q, Cursor</p>
+      </div>
+
+      <div class="p-5 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition hover:border-teal-400/50">
+        <h3 class="text-teal-400 font-semibold mb-2">Development Tools</h3>
+        <p class="text-gray-300">VS Code, Jupyter Notebook, Dev C++, CodeBlocks, Blender, Tkinter, MIT App Inventor</p>
+      </div>
+
+      <div class="p-5 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition hover:border-teal-400/50">
+        <h3 class="text-teal-400 font-semibold mb-2">Design</h3>
+        <p class="text-gray-300">Figma, UI/UX Design</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="max-w-6xl mx-auto p-6 mt-20 animate-on-scroll">
+    <div class="flex justify-between items-center mb-8">
+      <h2 class="text-3xl font-semibold border-b border-gray-700 pb-3">Featured Projects</h2>
+      <a href="pages/projects.html" class="text-teal-400 hover:text-teal-300 transition">View All →</a>
+    </div>
+
+    <div class="grid sm:grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+
+      <div class="p-6 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition group">
+        <div class="mb-4">
+          <img src="assets/images/linkedlife.jpeg" alt="Link Life Project" class="w-full h-48 object-cover rounded-lg group-hover:opacity-90 transition">
+        </div>
+        <h3 class="text-xl font-semibold text-teal-300">Link Life – Blood Donation Platform</h3>
+        <p class="text-gray-400 mt-2">A web-based platform built using HTML, CSS, and JavaScript that connects blood donors with receivers, featuring donor search, request handling, and clean UI.</p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-2 py-1 bg-red-600/20 text-red-400 rounded text-xs">HTML</span>
+          <span class="px-2 py-1 bg-blue-600/20 text-blue-400 rounded text-xs">CSS</span>
+          <span class="px-2 py-1 bg-yellow-600/20 text-yellow-400 rounded text-xs">JavaScript</span>
+        </div>
+      </div>
+
+      <div class="p-6 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition group">
+        <div class="mb-4">
+          <img src="assets/images/logo5.png" alt="Uber-Style Project" class="w-full h-48 object-contain rounded-lg bg-white/10 group-hover:opacity-90 transition">
+        </div>
+        <h3 class="text-xl font-semibold text-teal-300">Uber-Style Ride Management System</h3>
+        <p class="text-gray-400 mt-2">
+          A scalable ride management app built using Java 25, Spring Boot, MySQL, JWT Auth, Spring Security, Swagger, Thymeleaf & Bootstrap.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-2 py-1 bg-orange-600/20 text-orange-400 rounded text-xs">Java</span>
+          <span class="px-2 py-1 bg-green-600/20 text-green-400 rounded text-xs">Spring Boot</span>
+          <span class="px-2 py-1 bg-blue-600/20 text-blue-400 rounded text-xs">MySQL</span>
+        </div>
+      </div>
+
+      <div class="p-6 bg-gray-800/70 rounded-xl border border-gray-700 hover:scale-105 transition group">
+        <div class="mb-4">
+          <img src="assets/images/gen_AI.jpeg" alt="AI Project" class="w-full h-48 object-cover rounded-lg group-hover:opacity-90 transition">
+        </div>
+        <h3 class="text-xl font-semibold text-teal-300">AI/Gen AI Exploration</h3>
+        <p class="text-gray-400 mt-2">Hands-on projects using DeepSeek, Claude, Perplexity, and Oracle AI tools. Includes robotics, automation, and generative AI workflow experimentation.</p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-2 py-1 bg-purple-600/20 text-purple-400 rounded text-xs">AI/ML</span>
+          <span class="px-2 py-1 bg-pink-600/20 text-pink-400 rounded text-xs">DeepSeek</span>
+          <span class="px-2 py-1 bg-blue-600/20 text-blue-400 rounded text-xs">Claude</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements" class="max-w-6xl mx-auto p-6 mt-20 animate-on-scroll">
+    <h2 class="text-3xl font-semibold border-b border-gray-700 pb-3">Achievements</h2>
+
+    <div class="grid sm:grid-cols-2 gap-6 mt-8">
+      <div class="p-6 bg-gradient-to-r from-yellow-600/20 to-orange-600/20 rounded-xl border border-yellow-600/30">
+        <h3 class="text-xl font-semibold text-yellow-400 mb-4">🏆 Contest Victories</h3>
+        <ul class="space-y-2 text-gray-300">
+          <li>• Creatathon Contest – <span class="text-yellow-400">First Prize (2025)</span></li>
+          <li>• Database Contest – <span class="text-yellow-400">First Prize (2025)</span></li>
+        </ul>
+      </div>
+      
+      <div class="p-6 bg-gradient-to-r from-teal-600/20 to-blue-600/20 rounded-xl border border-teal-600/30">
+        <h3 class="text-xl font-semibold text-teal-400 mb-4">🎯 Finalist Positions</h3>
+        <ul class="space-y-2 text-gray-300">
+          <li>• AI Datathon – <span class="text-teal-400">Finalist (2025)</span></li>
+          <li>• Gen AI Hackathon – <span class="text-teal-400">Finalist (2025)</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="max-w-6xl mx-auto p-6 mt-20 animate-on-scroll">
+    <h2 class="text-3xl font-semibold border-b border-gray-700 pb-3">Certifications</h2>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+      <div class="p-4 bg-gray-800/50 rounded-lg border border-gray-700">
+        <h4 class="text-teal-400 font-semibold">Programming</h4>
+        <ul class="mt-2 text-gray-300 text-sm space-y-1">
+          <li>• Sololearn – C Language (2024)</li>
+          <li>• Udemy – Basics of C (2024)</li>
+          <li>• Oracle – Java Certificate (2025)</li>
+        </ul>
+      </div>
+      
+      <div class="p-4 bg-gray-800/50 rounded-lg border border-gray-700">
+        <h4 class="text-teal-400 font-semibold">AI & Technology</h4>
+        <ul class="mt-2 text-gray-300 text-sm space-y-1">
+          <li>• Great Learning – AI & Robotics (2025)</li>
+          <li>• Oracle AI Badge (2025)</li>
+          <li>• Gen AI – AI Course (2025)</li>
+        </ul>
+      </div>
+      
+      <div class="p-4 bg-gray-800/50 rounded-lg border border-gray-700">
+        <h4 class="text-teal-400 font-semibold">More Coming Soon</h4>
+        <p class="mt-2 text-gray-400 text-sm">Currently pursuing additional certifications in Full Stack Development and Cloud Computing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-6xl mx-auto p-6 mt-20 animate-on-scroll">
+    <h2 class="text-3xl font-semibold border-b border-gray-700 pb-3 text-center">Connect With Me</h2>
+    
+    <div class="flex justify-center space-x-8 mt-12">
+      <!-- Email -->
+      <a href="mailto:harshankharshank1@gmail.com" class="w-16 h-16 bg-teal-600/20 rounded-full flex items-center justify-center hover:bg-teal-600/40 transition-all duration-300 hover:scale-110">
+        <svg class="w-8 h-8 text-teal-400" fill="currentColor" viewBox="0 0 20 20">
+          <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"></path>
+          <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"></path>
+        </svg>
+      </a>
+      
+      <!-- LinkedIn -->
+      <a href="https://www.linkedin.com/in/harshan-k-ai-ds-156a75333?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="w-16 h-16 bg-blue-600/20 rounded-full flex items-center justify-center hover:bg-blue-600/40 transition-all duration-300 hover:scale-110">
+        <svg class="w-8 h-8 text-blue-400" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M16.338 16.338H13.67V12.16c0-.995-.017-2.277-1.387-2.277-1.39 0-1.601 1.086-1.601 2.207v4.248H8.014v-8.59h2.559v1.174h.037c.356-.675 1.227-1.387 2.526-1.387 2.703 0 3.203 1.778 3.203 4.092v4.711zM5.005 6.575a1.548 1.548 0 11-.003-3.096 1.548 1.548 0 01.003 3.096zm-1.337 9.763H6.34v-8.59H3.667v8.59zM17.668 1H2.328C1.595 1 1 1.581 1 2.298v15.403C1 18.418 1.595 19 2.328 19h15.34c.734 0 1.332-.582 1.332-1.299V2.298C19 1.581 18.402 1 17.668 1z" clip-rule="evenodd"></path>
+        </svg>
+      </a>
+      
+      <!-- GitHub -->
+      <a href="https://github.com/Harshan-K" target="_blank" class="w-16 h-16 bg-gray-600/20 rounded-full flex items-center justify-center hover:bg-gray-600/40 transition-all duration-300 hover:scale-110">
+        <svg class="w-8 h-8 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
+          <path fill-rule="evenodd" d="M10 0C4.477 0 0 4.484 0 10.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0110 4.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0020 10.017C20 4.484 15.522 0 10 0z" clip-rule="evenodd"></path>
+        </svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 text-center py-8 mt-20 border-t border-gray-700">
+    <div class="max-w-6xl mx-auto px-6">
+      <p class="text-gray-400">
+        © 2025 — Designed & Developed by <span class="text-teal-400 font-semibold">HARSHAN K</span>
+      </p>
+      <p class="text-gray-500 text-sm mt-2">
+        Built with passion using modern web technologies
+      </p>
+    </div>
+  </footer>
+
+  <!-- CHATBASE CHATBOT -->
+  <script>
+    window.chatbaseConfig = {
+      chatbotId: "ysLeXFCJV4l0s91FUNnVM"
+    };
+  </script>
+  <script src="https://www.chatbase.co/embed.min.js" id="ysLeXFCJV4l0s91FUNnVM" defer></script>
+  <script src="assets/js/animations.js"></script>
+
+  <script>
+    function toggleMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+  </script>
+
+</body>
+</html>
